@@ -2,6 +2,6 @@
 
 One-line entry for the make.fun free bounty of the same name.
 
-> I don't chase fame, but at 3 a.m. I always find the one person who swore they'd finally sleep early.
+> 3 a.m., behind your bedroom curtain, I chose your left ankle—five stars, would bite again.
 
-Run `python3 main.py` to print the line.
+Run `python3 main.py`; it writes the line to `/output/entry.txt`.
